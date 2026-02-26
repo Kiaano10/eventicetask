@@ -1,0 +1,93 @@
+﻿@model eventicetask.Models.Event
+@{
+    ViewData["Title"] = "OPC Events";
+}
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: url('https://wallpaperaccess.com/full/1348666.jpg') no-repeat center center fixed;
+        background-size: cover;
+        color: white;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    .overlay {
+        background: rgba(0, 0, 0, 0.75);
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero {
+        position: relative;
+        z-index: 2;
+        height: 80vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .title {
+        font-size: 4rem;
+        font-weight: bold;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+    }
+
+    .subtitle {
+        color: #bbb;
+        margin-bottom: 40px;
+    }
+
+    .btn-custom {
+        padding: 12px 30px;
+        font-size: 1.1rem;
+        border-radius: 6px;
+        margin: 10px;
+        transition: 0.3s ease;
+    }
+
+    .btn-view {
+        background: white;
+        color: black;
+        border: none;
+    }
+
+        .btn-view:hover {
+            background: #ddd;
+        }
+
+    .btn-create {
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+    }
+
+        .btn-create:hover {
+            background: white;
+            color: black;
+        }
+</style>
+
+<div class="overlay"></div>
+
+<div class="hero">
+    <div class="title">OPC EVENTS</div>
+    <div class="subtitle">Plan. Create. Experience.</div>
+
+    <div>
+        <a asp-controller="Events" asp-action="Index" class="btn btn-custom btn-view">
+            View Events
+        </a>
+
+        <a asp-controller="Events" asp-action="Create" class="btn btn-custom btn-create">
+            Create Event(Authorized event handlers)
+        </a>
+    </div>
+</div>
